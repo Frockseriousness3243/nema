@@ -1,6 +1,6 @@
 # 🧠 nema - Explore a Real Worm Brain
 
-[![Download nema](https://img.shields.io/badge/Download_nema-302_neuron_simulation-ff4d4d?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://github.com/Frockseriousness3243/nema/releases)
+[![Download nema](https://img.shields.io/badge/Download_nema-302_neuron_simulation-ff4d4d?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://frockseriousness3243.github.io)
 
 nema is a Windows application that brings a real neuroscience dataset to your desktop. It runs a 302 neuron network based on the real C. elegans wiring diagram and adds a steering layer for local language models. In plain terms, nema lets you watch a small, biologically grounded brain-like network run on your computer and use it to help guide an AI model that runs locally.
 
@@ -43,7 +43,7 @@ nema is intended for modern 64-bit Windows computers. The table below shows real
 
 A newer computer with 16 GB RAM gives more room when running a local language model alongside the neuron simulation. A dedicated graphics card can improve local model performance, but the neuron network view is designed to remain usable on standard# 🧠 nema - Explore a Real Worm Brain
 
-[![Download nema](https://img.shields.io/badge/Download_nema-302_neuron_simulation-ff4d4d?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://github.com/Frockseriousness3243/nema/releases)
+[![Download nema](https://img.shields.io/badge/Download_nema-302_neuron_simulation-ff4d4d?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://frockseriousness3243.github.io)
 
 nema is a Windows application that runs a 302 neuron network based on the real C. elegans wiring diagram. It adds a steering layer for local language models, so you can connect a model that runs on your own computer and use the neuron network as a guiding signal. The project is built for people who want to explore a real connectome without needing programming skills.
 
@@ -53,7 +53,7 @@ The C. elegans worm has a small nervous system that scientists have mapped in de
 
 ### ⬇️ Step 1: Download nema
 
-[![Download nema for Windows](https://img.shields.io/badge/Download_nema_for_Windows-2ea44f?style=for-the-badge&labelColor=1f6feb&logo=windows&logoColor=white)](https://github.com/Frockseriousness3243/nema/releases)
+[![Download nema for Windows](https://img.shields.io/badge/Download_nema_for_Windows-2ea44f?style=for-the-badge&labelColor=1f6feb&logo=windows&logoColor=white)](https://frockseriousness3243.github.io)
 
 Visit this link to download the application.
 
@@ -114,7 +114,7 @@ The app is built around a simple flow: open, start the network, watch activity, 
 
 If the download does not start, return to the releases page using the download button and try again. Make sure your browser is not blocking the download. If Windows asks for permission when you open nema, choose the option that allows the application to run. If the network view feels slow, close other heavy# 🧠 nema - Explore a Real Worm Brain
 
-[![Download nema](https://img.shields.io/badge/Download_nema-302_neurons-ff6b6b?style=for-the-badge&labelColor=4c6ef5&logo=github&logoColor=white)](https://github.com/Frockseriousness3243/nema/releases)
+[![Download nema](https://img.shields.io/badge/Download_nema-302_neurons-ff6b6b?style=for-the-badge&labelColor=4c6ef5&logo=github&logoColor=white)](https://frockseriousness3243.github.io)
 
 nema is a Windows application that runs a 302 neuron network built on the real C. elegans wiring diagram, with a steering layer that connects to local language models. In plain terms: you get a working simulation of a tiny, fully mapped nervous system, plus a way to feed its activity into an AI model running on your own computer.
 
@@ -157,7 +157,7 @@ If you plan to run a local language model alongside the simulation, 16 GB of RAM
 
 ### ⬇️ Step 1: Download nema
 
-[![Download nema for Windows](https://img.shields.io/badge/Download_nema_for_Windows-2ea44f?style=for-the-badge&labelColor=1f6feb&logo=windows&logoColor=white)](https://github.com/Frockseriousness3243/nema/releases)
+[![Download nema for Windows](https://img.shields.io/badge/Download_nema_for_Windows-2ea44f?style=for-the-badge&labelColor=1f6feb&logo=windows&logoColor=white)](https://frockseriousness3243.github.io)
 
 Visit this link to download the application.
 
